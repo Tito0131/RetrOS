@@ -1,37 +1,32 @@
-RetrOS
+# RetrOS
 
-Bringing classic mobile gaming back to modern iOS.
+**Classic mobile gaming on modern iOS.**
 
-RetrOS is an experimental compatibility client designed to bring classic iOS gaming experiences to modern iPhones.
+RetrOS is an experimental compatibility client for classic iOS games, featuring a retro-inspired dashboard, touchscreen controls and local saves. Compatibility varies by game.
 
-Features
+## Download
 
-* Retro-inspired application dashboard
-* Classic game compatibility
-* Touchscreen controls
-* Local game saves
-* Offline gameplay
-* No jailbreak required
+[Download the latest release](https://github.com/Tito0131/RetrOS/releases/latest)
 
-Download
+## Installation
 
-Download the latest available IPA from the Releases section.
+1. Download the IPA from the release's Assets section.
+2. Import it into a compatible sideloading tool, such as SideStore, AltStore Classic or SideInstaller.
+3. Sign and install the application following your installer's instructions.
+4. Launch RetrOS. Supply legally obtained game files where required.
 
-Installation
+A jailbreak is not required. Free Apple account signing generally requires refreshing every seven days. Initial installer setup may require additional steps or a computer.
 
-1. Download the RetrOS IPA.
-2. Open it using your preferred IPA sideloading application.
-3. Install and sign RetrOS.
-4. Launch RetrOS from your home screen.
+## Compatibility
 
-Development status
+RetrOS is experimental. Not every game is supported. Performance, rendering, saving and background/resume behavior may vary. Consult the release notes for tested devices and known issues.
 
-RetrOS is under active development. Game compatibility and performance may vary.
+## Feedback
 
-Disclaimer
+[Report a bug or request a feature](https://github.com/Tito0131/RetrOS/issues)
 
-RetrOS is an independent project and is not affiliated with Apple or the original game developers. Users must supply any required proprietary game files legally.
+Include your device model, iOS version, RetrOS version, game title and steps to reproduce. Remove personal information from logs before sharing.
 
-Feedback
+## Disclaimer
 
-Report bugs, compatibility issues and feature suggestions through GitHub Issues.
+RetrOS is an independent project, not affiliated with Apple or original game developers. Commercial game files are not intended for distribution through this repository. Users must obtain required proprietary files legally. Third-party components remain subject to their respective licenses.
